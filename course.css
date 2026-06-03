@@ -1,0 +1,480 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+.main_menu{
+    height: 80px;
+    width: 100%;
+    float: left;
+    background-color: #4C5A7D;
+}
+.menu_logo{
+    height: 100%;
+    width: 30%;
+    float: left;
+}
+.menu_logo img{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.menu_option{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+.menu_option ul li {
+    display: inline-block;
+    margin-top:20px;
+    margin-left:20px;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.menu_option ul li a:hover{
+    color: orange;
+}
+.menu_option a{
+    display: inline-block; 
+    color: white;
+    text-decoration: none;
+}
+.menu_btn{
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+.menu_btn .btn1 {
+    height: 50px;
+    width: 120px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 30px;
+    border: 2px solid orange;
+}
+.menu_btn .btn2 {
+    height: 40px;
+    width: 50px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 50px;
+    border: 2px solid orange;
+    display: none;
+
+}
+.menu_btn .btn1:hover{
+    background-color: orange;
+    color: white;
+}
+.coure_banner{
+    height: 350px;
+    width: 100%;
+    float: left;
+    background-image: url(courses\ banner\ img.jpg);
+    background-size: cover;
+    margin-bottom: 20px;
+}
+.course_blur{
+    height: 100%;
+    width: 100%;
+    float: left;background-color: hsla(240,50%,10%,0.5);
+}
+.course_blur h1{
+    font-size:60px;
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+
+}
+.course_blur p{
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+.lorem_box{
+    height: 200px;
+    width: 100%;
+    float: left;
+    margin-bottom: 20px;
+}
+.lorem_box p{
+    font-size: 25px;
+    text-align: center;
+    color: gray;
+    margin-top: 20px;
+}
+.courses_main_div{
+    height:2000px;
+    width: 100%;
+    float: left;
+}
+.courses_1{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+    border: 2px solid lightgray;
+    box-sizing: border-box;
+}
+.courses_11{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://media.istockphoto.com/id/1439425791/photo/digital-technology-software-development-concept-coding-programmer-working-on-laptop-with.jpg?s=612x612&w=0&k=20&c=43WZfDZcnI2lULx83NVAtFiGyzKHzi4HyLqYZgggX-c=);
+    background-size: cover;
+}
+.courses_12{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+.courses_12 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_12 p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.courses_13{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_13 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_13 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_2{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+}.courses_21{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://vjcet.org/storage/departments/media/152/bhm54bd6546.jpg);
+    background-size: cover;
+}
+.courses_22{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+
+.courses_22 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_22 p{
+    font-size: 20px;
+    margin-left: 20px;
+
+}
+.courses_23{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_23 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_23 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_3{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+}
+.courses_31{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://surfsearch.org/wp-content/uploads/Biotechnology-Salaries.jpeg);
+    background-size: cover;
+}
+.courses_32{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+.courses_32 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_32 p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.courses_33{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_33 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+  
+}
+.courses_33 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_4{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+    border: 2px solid lightgray;
+}
+.courses_41{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://www.rumc.edu.my/wp-content/uploads/2024/06/Copy-of-RUMC-IL-186-1024x683.jpg);
+    background-size: cover;
+}
+.courses_42{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+.courses_42 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_42 p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.courses_43{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_43 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+   
+}
+.courses_43 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_5{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+    border: 2px solid lightgray;
+}
+.courses_51{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlWlPVMzDzJY6b3u25Hd5mm6ZDVJ52yFcl9Q&s);
+    background-size: cover;
+}
+.courses_52{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+.courses_52 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_52 p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.courses_53{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_53 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+  
+}
+.courses_53 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_6{
+    height: 30%;
+    width: 45%;
+    float: left;
+    margin-top:40px;
+    margin-left: 20px;
+    border: 2px solid lightgray;
+}
+.courses_61{
+    height:60%;
+    width: 100%;
+    float: left;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFfzqBomM2s1ZzRDHVJhWjfHaI3538MDw-FA&s);
+    background-size: cover;
+}
+.courses_62{
+    height: 30%;
+    width: 100%;
+    float: left;
+}
+.courses_62 h1{
+    font-size: 45px;
+    margin-left: 20px;
+}
+.courses_62 p{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.courses_63{
+    height: 10%;
+    width: 100%;
+    float: left;
+    border: 2px solid lightgray;
+}
+.courses_63 i{
+    font-size:15px;
+    margin-left:45px;
+    margin-top: 10px;
+    float: left;
+}
+.courses_63 p{
+    font-size: 15px;
+    margin-left:10px;
+    margin-top: 10px;
+    float: left;
+}
+.clients{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color: #EEA412;
+}
+.clients img{
+    margin-left: 20px;
+    margin-top: 80px;
+    color: orange;
+}
+.clients img:hover{
+    background-color: orange;
+    color:white;
+}
+.footer_mainbox{
+    height: 400px;
+    width: 100%;
+    float: left;
+    background-image: url(https://img.freepik.com/free-vector/abstract-blue-color-geometric-polygon-design-background_1055-23569.jpg?semt=ais_hybrid&w=740);
+    background-size: cover;
+}
+.footer_subbox{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.footer_box1{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box2{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box3{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box1 h2{
+    /* text-align: center; */
+    font-size: 35px;
+    margin-top: 100px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box1 p{
+    font-size:15px;
+    margin-top: 15px;
+    margin-left: 20px;
+    color:whitesmoke;
+}
+.footer_box1 i{
+    font-size: 30px;
+   margin-top:35px;
+   margin-left: 20px;
+}
+.footer_box2 h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 65px;
+    margin-left: 35px;
+}
+.footer_box2 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box3 h1{
+    font-size: 35px;
+    margin-top: 55px;
+    margin-left: 45px;
+    color: white;
+}
+.footer_box3 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 45px;
+    color: white;
+}

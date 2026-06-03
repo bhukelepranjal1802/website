@@ -1,0 +1,481 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+.main_menu{
+    height: 80px;
+    width: 100%;
+    float: left;
+    background-color: #4C5A7D;
+}
+.menu_logo{
+    height: 100%;
+    width: 30%;
+    float: left;
+}
+.menu_logo img{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.menu_option{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+.menu_option ul li {
+    display: inline-block;
+    margin-top:20px;
+    margin-left:20px;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.menu_option ul li a:hover{
+    color: orange;
+}
+.menu_option a{
+    display: inline-block; 
+    color: white;
+    text-decoration: none;
+}
+.menu_btn{
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+.menu_btn .btn1 {
+    height: 50px;
+    width: 120px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 30px;
+    border: 2px solid orange;
+}
+.menu_btn .btn2 {
+    height: 40px;
+    width: 50px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 50px;
+    border: 2px solid orange;
+    display: none;
+
+}
+.menu_btn .btn1:hover{
+    background-color: orange;
+    color: white;
+}
+.banner{
+    height:350px;
+    width: 100%;
+    float: left;
+    background-image: url(about_banner\ img.webp);
+    background-size: cover;
+}
+/* .banner img{ */
+    /* height: 100%; */
+    /* width: 100%; */
+    /* float: left; */
+    /* background-size: cover; */
+/* } */
+.banner_blur{
+     height: 95%;
+    width: 100%;
+    float: left;
+    /* text-align: right; */
+    background-color: hsla(240,50%,10%,0.5);
+}
+.banner_blur h1{
+    font-size: 60px;
+    text-align: center;
+    margin-top: 160px;
+    color: white;
+}
+.banner_blur p{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+.about_title{
+    height:800px;
+    width: 100%;
+    float: left;
+
+}
+.about_title h1{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 50px;
+}
+.about_title p{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 20px;
+    color: gray;
+}
+.about_description1{
+    height: 300px;
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+}
+.about_imp{
+    height: 100%;
+    width: 50%;
+    float: left;
+    background-color: white;
+}
+.about_img{
+    height: 100%;
+    width: 50%;
+    float: left;
+    background-color:pink;
+}
+.about_imp h3{
+    color: orange;
+    margin-left: 15px;
+    font-size: 20px;
+    text-transform:uppercase;
+}
+.about_img h1{
+    font-size:15px;
+    font-family: arial;
+
+}
+.about_imp h4{
+    color:#5E4E3C ;
+}
+.about_img img{
+    height: 100%;
+    width: 100%;
+}
+.about_imp button{
+    margin-top: 30px;
+    margin-left: 40px;
+    border: 2px solid orange;
+    height: 50px;
+    width: 130px;
+    background-color:black;
+    color: white;
+}
+.about_imp button:hover{
+    background-color: orange;
+}
+.about_description2{
+    height: 300px;
+    width: 100%;
+    float: left;
+    margin-top:20px;
+}
+.about_imp1{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+.about_img1{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+.about_img1 img{
+    height: 90%;
+    width: 80%;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.about_imp1 h2{
+    font-size:50px;
+    font-weight: lighter;
+}
+.about_imp1 p{
+    font-size: 17px;
+    color: black;
+}
+.about_imp1 button{
+    height: 50px;
+    width: 120px;
+    color: white;
+    background-color: black;
+    border: 2px solid orange;
+    margin-top: 5px;
+    margin-left: 90px;
+}
+.about_imp1 button:hover{
+    background-color: orange;
+}
+.vision{
+    height: 500px;
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.vision_box1{
+    height: 90%;
+    width: 30%;
+    float: left;
+    background-color:white;
+    border: 2px solid lightgray;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+.vision_box11{
+    height: 40%;
+    width: 100%;
+    float: left;
+}
+.vision_box11 img{
+    height: 130px;
+    width: 150px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border: 2px solid aqua;
+    border-radius: 20px;
+
+}
+.vision_box11 h1{
+    font-size: 30px;
+    margin-top:10px;
+    margin-left: 20px;
+}
+.vision_box12{
+    height: 60%;
+    width: 100%;
+    float: left;
+}
+ .vision_box12 p{
+    font-size: 20px;
+    margin-right: 10px;
+    margin-left: 15px;
+    margin-top: 30px;
+
+}
+.vision_box2{
+    height: 90%;
+    width: 30%;
+    float: left;
+    background-color:white;
+    border: 2px solid lightgray;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+.vision_box21{
+    height: 40%;
+    width: 100%;
+    float: left;
+}
+.vision_box21 img{
+     height: 130px;
+    width: 150px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border: 2px solid aqua;
+    border-radius: 20px;
+}
+.vision_box21 h1{
+    font-size: 30px;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+.vision_box22{
+    height: 60%;
+    width: 100%;
+    float: left;
+}
+.vision_box22 p{
+    font-size: 20px;
+    margin-right: 10px;
+    margin-left: 15px;
+    margin-top: 30px;
+
+}
+.vision_box3{
+    height: 90%;
+    width: 30%;
+    float: left;
+    background-color:white;
+    border: 2px solid lightgray;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+.vision_box31{
+    height: 40%;
+    width: 100%;
+    float: left;
+}
+.vision_box31 img{
+      height: 130px;
+    width: 150px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border: 2px solid aqua;
+    border-radius: 20px;
+}
+.vision_box31 h1{
+    font-size: 30px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.vision_box32{
+    height: 60%;
+    width: 100%;
+    float: left;
+}
+.vision_box32 p{
+    font-size: 20px;
+    margin-right: 10px;
+    margin-left: 15px;
+    margin-top: 30px;
+
+}
+.testimonials{
+    height: 560px;
+    width: 100%;
+    float: left;
+    background-image: url(https://www.ccl.org/wp-content/uploads/2020/04/employee-engagement-and-motivation-center-for-creative-leadership.jpg);
+    background-size: cover;
+
+}
+.testimonials h1{
+    text-align: center;
+    font-size:50px;
+    color: white;
+    margin-top: 40px;
+}
+.testimonials p{
+    color:gray;
+    margin-left: 100px;
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.testimonials_sub_box{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+}
+.testimonials_sub_box img{
+    height:70px;
+    width: 70px;
+    float: left;
+    border-radius: 50%;
+    margin-top: 50px;
+    margin-left: 570px;
+    border: 1px solid gray;
+}
+.testimonials_sub_box  h3{
+    color: white;
+    margin-top: 140px;
+    margin-left: 540px;
+}
+.testimonials_box1{
+    height: 180px;
+    width: 550px;
+    float: left;
+    background-color: black;
+    margin-left:350px;
+    margin-top: 50px;
+}
+.testimonials_box1 h2{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 40px;
+}
+.testimonials_box1 p{
+    color: gray;
+
+}
+.clients{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color: #EEA412;
+}
+.clients img{
+    margin-left: 20px;
+    margin-top: 80px;
+    color: orange;
+}
+.clients img:hover{
+    background-color: orange;
+    color:white;
+}
+.footer_mainbox{
+    height: 400px;
+    width: 100%;
+    float: left;
+    background-image: url(https://img.freepik.com/free-vector/abstract-blue-color-geometric-polygon-design-background_1055-23569.jpg?semt=ais_hybrid&w=740);
+    background-size: cover;
+}
+.footer_subbox{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.footer_box1{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box2{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box3{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box1 h2{
+    /* text-align: center; */
+    font-size: 35px;
+    margin-top: 100px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box1 p{
+    font-size:15px;
+    margin-top: 15px;
+    margin-left: 20px;
+    color:whitesmoke;
+}
+.footer_box1 i{
+    font-size: 30px;
+   margin-top:35px;
+   margin-left: 20px;
+}
+.footer_box2 h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 65px;
+    margin-left: 35px;
+}
+.footer_box2 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box3 h1{
+    font-size: 35px;
+    margin-top: 55px;
+    margin-left: 45px;
+    color: white;
+}
+.footer_box3 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 45px;
+    color: white;
+}

@@ -1,0 +1,1065 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+.main_menu{
+    height: 80px;
+    width: 100%;
+    float: left;
+    background-color: #4C5A7D;
+}
+.menu_logo{
+    height: 100%;
+    width: 30%;
+    float: left;
+}
+.menu_logo img{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.menu_option{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+.menu_option ul li {
+    display: inline-block;
+    margin-top:20px;
+    margin-left:20px;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.menu_option ul li a:hover{
+    color: orange;
+}
+.menu_option a{
+    display: inline-block; 
+    color: white;
+    text-decoration: none;
+}
+.menu_btn{
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+.menu_btn .btn1 {
+    height: 50px;
+    width: 120px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 30px;
+    border: 2px solid orange;
+}
+.menu_btn .btn2 {
+    height: 40px;
+    width: 50px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 50px;
+    border: 2px solid orange;
+    display: none;
+
+}
+.menu_btn .btn1:hover{
+    background-color: orange;
+    color: white;
+}
+@media (max-width:667px){
+    .menu_logo{
+        width: 50%;
+    }
+    .menu_option{
+        display: none;
+    }
+    .menu_btn{
+        width: 50%;
+        text-align: right;
+    }
+    .menu_btn .btn1{
+        display: none;
+    }
+    .menu_btn .btn2{
+        width: 20%;
+        display: inline-block;
+        margin-right: 10px;
+    }
+}
+.slider{
+    height: 500px;
+    width: 100%;
+    float: left;
+    background-image: url(slider\ 1img.jpg);
+    background-size: 100% 100%;
+}
+.slider_blur{
+    height: 100%;
+    width: 100%;
+    float: left;
+    text-align: right;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.slider_padding{
+    padding:100px;
+
+}
+.slider h1{
+    font-size: 60px;
+    color: white;
+    margin-top: 100px;
+}
+.slider h1 span{
+    color: orange;
+}
+.slider p{
+    font-size:22px;
+    margin-top: 20px;
+    color: white;
+}
+.slider button{
+    height: 60px;
+    width: 120px;
+    margin-top: 15px;
+    margin-left: 30px;
+    font-size: 15px;
+    background-color: orange;
+    color: white;
+    border: 2px solid white;
+}
+@media(max-width:667px){
+    .slider{
+        height: 400px;
+    }
+    .slider_padding{
+        padding: 30px;
+    }
+    .slider_padding h1{
+        font-size: 30px;
+    }
+    .slider_padding p{
+        font-size: 16px;
+    }
+    .slider_padding button{
+        height: 40px;
+        width: 100px;
+        font-size: 10px;
+    }
+}
+.about_title{
+    height:800px;
+    width: 100%;
+    float: left;
+
+}
+.about_title h1{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 50px;
+}
+.about_title p{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 20px;
+    color: gray;
+}
+.about_description1{
+    height: 300px;
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+}
+.about_imp{
+    height: 100%;
+    width: 50%;
+    float: left;
+    background-color: white;
+}
+.about_img{
+    height: 100%;
+    width: 50%;
+    float: left;
+    background-color:pink;
+}
+.about_imp h3{
+    color: orange;
+    margin-left: 15px;
+    font-size: 20px;
+    text-transform:uppercase;
+}
+.about_img h1{
+    font-size:15px;
+    font-family: arial;
+
+}
+.about_imp h4{
+    color:#5E4E3C ;
+}
+.about_img img{
+    height: 100%;
+    width: 100%;
+}
+.about_imp button{
+    margin-top: 30px;
+    margin-left: 40px;
+    border: 2px solid orange;
+    height: 50px;
+    width: 130px;
+    background-color:black;
+    color: white;
+}
+.about_imp button:hover{
+    background-color: orange;
+}
+.about_description2{
+    height: 300px;
+    width: 100%;
+    float: left;
+    margin-top:20px;
+}
+.about_imp1{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+.about_img1{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+.about_img1 img{
+    height: 90%;
+    width: 80%;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.about_imp1 h2{
+    font-size:50px;
+    font-weight: lighter;
+}
+.about_imp1 p{
+    font-size: 17px;
+    color: black;
+}
+.about_imp1 button{
+    height: 50px;
+    width: 120px;
+    color: white;
+    background-color: black;
+    border: 2px solid orange;
+    margin-top: 5px;
+    margin-left: 90px;
+}
+.about_imp1 button:hover{
+    background-color: orange;
+}
+@media(max-width:667px){
+    .about_title {
+        font-size: 20px;
+    }
+    .about_imp{
+        font-size:10px;
+       
+    }
+    .about_imp h1{
+        font-size:14px;
+    }
+    .about_imp button{
+        height: 30px;
+        width: 80px;
+        font-size: 10px;
+
+    }
+    .about_img{
+        height:200px;
+        width: 50%;
+    }
+    .about_imp1{
+        font-size: 10px;
+    }
+    .about_imp1 h2{
+        font-size:20px;
+    }
+    .about_imp1 p{
+        font-size: 10px;
+    }
+    .about_img1{
+        height: 200px;
+        width: 50%;
+        margin-top: -15px;
+    }
+    .about_imp1 button{
+        height: 30px;
+        width: 80px;
+    }
+}
+.our_history{
+    height: 800px;
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin-top: 20px;
+}
+.our_history h1{
+    font-size: 50px;
+    margin-top: 40px;
+}
+.our_history p{
+    font-size: 20px;
+    margin-top: 10px;
+    color: gray;
+}
+.box1{
+    height:350px;
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+}
+.box11{
+    height:70%;
+    width: 20%;
+    float: left;
+    background-image: url(https://media.istockphoto.com/id/1347652268/photo/group-of-colleagues-celebrating-success.jpg?s=612x612&w=0&k=20&c=dojtkf9ItX21j3jtlGOGpbKDs320TTAuofoGnNSZD8Y=);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    margin-top: 10px;
+    margin-left: 100px;
+}
+.box111{
+     height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    
+}
+.box111 h2{
+    font-size: 30px;
+    color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.box111 p{
+    font-size:17px;
+    margin-top:60px;
+    margin-left: 5px;
+    color: white;
+}
+.box12{
+  height:70%;
+    width: 20%;
+    float: left;
+    background-image: url(https://media.istockphoto.com/id/1347652268/photo/group-of-colleagues-celebrating-success.jpg?s=612x612&w=0&k=20&c=dojtkf9ItX21j3jtlGOGpbKDs320TTAuofoGnNSZD8Y=);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    margin-top: 10px;
+    margin-left: 300px;
+}
+.box112{
+     height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    
+}
+.box112 h2{
+    font-size: 30px;
+    color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.box112 p{
+    font-size:17px;
+    margin-top:60px;
+    margin-left: 5px;
+    color: white;
+}
+.box13{
+    height:5px;
+    width: 100%;
+    float: left;
+    background-color:orange;
+    margin-top: 50px;
+}
+.box131{
+    height: 20px;
+    width:20px;
+    float: left;
+    background-color:orangered;
+    margin-top: -7px;
+    margin-left: 90px;
+    border: 2px solid orange;
+    border-radius:6px;
+}
+.box132{
+    height: 20px;
+    width:20px;
+    float: left;
+    background-color:orangered;
+    margin-top: -7px;
+    margin-left:200px;
+    border: 2px solid orange;
+    border-radius:6px;
+}
+.box133{
+    height: 20px;
+    width:20px;
+    float: left;
+    background-color:orangered;
+    margin-top: -7px;
+    margin-left:300px;
+    border: 2px solid orange;
+    border-radius:6px;
+}
+.box134{
+    height: 20px;
+    width:20px;
+    float: left;
+    background-color:orangered;
+    margin-top: -7px;
+    margin-left:400px;
+    border: 2px solid orange;
+    border-radius:6px;
+}
+.box2{
+    height:290px;
+    width: 100%;
+    float: left;
+}
+.box21{
+       height:75%;
+    width: 20%;
+    float: left;
+    background-image: url(https://media.istockphoto.com/id/1347652268/photo/group-of-colleagues-celebrating-success.jpg?s=612x612&w=0&k=20&c=dojtkf9ItX21j3jtlGOGpbKDs320TTAuofoGnNSZD8Y=);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    margin-top: 35px;
+    margin-left: 350px; 
+}
+.box211{
+ height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+}
+.box211 h2{
+    font-size: 30px;
+    color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.box211 p{
+    font-size:17px;
+    margin-top:60px;
+    margin-left: 5px;
+    color: white;
+}
+.box22{
+    height:75%;
+    width: 20%;
+    float: left;
+    background-image: url(https://media.istockphoto.com/id/1347652268/photo/group-of-colleagues-celebrating-success.jpg?s=612x612&w=0&k=20&c=dojtkf9ItX21j3jtlGOGpbKDs320TTAuofoGnNSZD8Y=);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange;
+    margin-top: 35px;
+    margin-left: 300px;
+}
+.box221{
+   height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+    border-radius: 20px;
+    background-size: 100% 100%;
+    border: 2px solid orange; 
+}
+.box221 h2{
+    font-size: 30px;
+    color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.box221 p{
+    font-size:17px;
+    margin-top:60px;
+    margin-left: 5px;
+    color: white;
+}
+@media(max-width:667px){
+    .our_history h1{
+        font-size: 35px;
+    }
+    .box11{
+        height: 200px;
+        width: 300px;
+        text-align: center;
+        margin-left: 150px;
+    }
+    .box11 h2{
+        font-size: 25px;
+        margin-left: 20px;
+    }
+    .box11 p{
+        font-size: 15px;
+    }
+
+    .box12{
+        height: 200px;
+        width: 300px;
+        margin-left: 150px;
+    }
+    .box12 h2{
+        font-size: 25px;
+        margin-left: 20px;
+    }
+    .box12 p{
+        font-size: 15px;
+    }
+    
+    .box13{
+        display:none;
+    }
+    .box21{
+        height: 200px;
+        width: 300px;
+        margin-left: 150px;
+        margin-top: 100px;
+    }
+    .box21 h2{
+        font-size: 25px;
+        margin-left: 20px;
+    }
+    .box21 p{
+        font-size: 15px;
+    }
+    .box22{
+        height: 200px;
+        width: 300px;
+        margin-left: 150px;
+    }
+    .box22 h2{
+        font-size: 25px;
+        margin-left: 20px;
+    }
+    .box22 p{
+        font-size: 15px;
+    }
+}
+.counter_main_box{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color:#2D3032;
+}
+.counter_sub_box{
+    height: 150px;
+    width: 80%;
+    float: left;
+    background-color:#EEA412;
+    margin-top:55px;
+    margin-left:130px;
+}
+.student_box{
+    height: 100%;
+    width:33.33%;
+    float: left;
+}
+.courser_box{
+    height: 100%;
+    width:33.33%;
+    float: left;
+}
+.year_complet_box{
+    height: 100%;
+    width:33.33%;
+    float: left;
+}
+.student_box img{
+    height: 150px;
+    width: 130px;
+    margin-left: -210px;
+}
+.student_box h1{
+    margin-top: -100px;
+    margin-left: 70px;
+    color: white;
+}
+.student_box h3{
+    margin-top: -5px;
+    margin-left:70px;
+    color: white;
+}
+.courser_box img{
+    height: 150px;
+    width: 120px;
+    float: left;
+}
+.courser_box h1{
+    color: white;
+}
+.courser_box h3{
+    color: white;
+}
+.year_complet_box img{
+    height: 150px;
+    width: 130px;
+    margin-left: -210px;
+}
+.year_complet_box h1{
+    margin-top: -110px;
+    color: white;
+    margin-left: 60px;
+}
+.year_complet_box h3{
+    margin-left: 120px;
+    color: white;
+}
+@media(max-width:667px){
+    .counter_main_box{
+        /* margin-top: 150px; */
+    }
+    .counter_sub_box{
+        height: auto;
+        width: 100%;
+        /* margin-top:150px; */
+    }
+    .student_box img{
+        height: 100px;
+        width: 100px;
+
+    }
+    .student_box h1{
+        font-size: 20px;
+    }
+    .student_box h3{
+        font-size: 15px;
+    }
+    .courser_box img{
+        height: 100px;
+        width: 100px;
+    }
+    .courser_box h1{
+        font-size: 20px;
+    }
+    .courser_box h3{
+        font-size: 15px;
+    }
+    .year_complet_box img{
+        height: 100px;
+        width: 100px;
+    }
+    .year_complet_box h1{
+        font-size: 20px;
+    }
+    .year_complet_box h4{
+        font-size: 15px;
+    }
+    .main_plan_box h1{
+        font-size: 10px;
+    }
+    .main_plan_box h4{
+        font-size: 10px;
+    }
+    .button_div{
+        width: 100%;
+        height: 100px;
+
+    }
+}
+.main_plan_box{
+    height: 850px;
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin-top: 300px;
+}
+.main_plan_box h1{
+ color:black;
+ font-size: 50px;
+}
+.main_plan_box h4{
+    font-size:20px;
+    color: gray;
+    margin-top: 20px;
+}
+.button_div{
+    height:80px;
+    width: 650px;
+    float: left;
+    text-align: center;
+    margin-top: 70px;
+    margin-left: 400px;
+    border: 2px solid lightgray;
+}
+.plan_button1{
+    height: 50px;
+    width: 250px;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-color: aqua;
+    color: white;
+    border: none;
+    font-size: 20px;
+}
+.plan_button2{
+    height: 50px;
+    width: 250px;
+    margin-top: 10px;
+    margin-left: 40px;
+    border: none;
+}
+.plan_button2:hover{
+    background-color: black;
+    color: white;
+}
+.order_box{
+    height: 500px;
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+}
+.order_box1{
+    height: 95%;
+    width:26%;
+    float: left;
+    margin-top:10px;
+    margin-left: 70px;
+    border: 2px solid lightgray;
+}
+.order_box2{
+    height: 95%;
+    width:26%;
+    float: left;
+    margin-top:7px;
+    margin-left: 50px;
+    border: 2px solid lightgray;
+}
+.order_box3{
+    height: 95%;
+    width:26%;
+    float: left;
+    margin-top:7px;
+    margin-left: 50px;
+    border: 2px solid lightgray;
+}
+.order_box11{
+    height:30%;
+    width: 100%;
+    background-color:#2D3032;
+}
+.order_box11:hover{
+    background-color: orange;
+}
+.order_box11 h1{
+    font-size:40px;
+    text-align: center;
+    color: white;
+}
+.order_box11 h3{
+    font-size:20px;
+    text-align: center;
+    color: white;
+    margin-top: 10px;
+    
+}
+.order_box12{
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+.order_box12 i{
+    font-size:30px;
+    float: left;
+    /* margin-top:15px; */
+    margin-left: 20px;
+    color: gray;
+}
+.order_box13{
+    height: 20%;
+    width: 100%;
+    float: left;
+    background-color: white;
+    border: 2px solid lightgray;
+}
+.order_box13 button{
+    height: 55px;
+    width: 130px;
+    font-size: 20px;
+    margin-top: 20px;
+    border: 2px solid orange;
+    background-color: black;
+    color: white;
+}
+.order_box13 button:hover{
+    background-color: orange;
+}
+.order_box21{
+    height:30%;
+    width: 100%;
+    background-color:black;
+
+}
+.order_box21 h1{
+    text-align: center;
+    font-size: 40PX;
+    color: white;
+}
+.order_box21 h3{
+    text-align: center;
+    color: white;
+    font-size:20px;
+    margin-top: 10px;
+}
+.order_box21:hover{
+    background-color: orange;
+}
+.order_box22{
+    height:50%;
+    width: 98%;
+    margin-top: -20px;
+}
+.order_box22 i{
+    font-size:30px;
+    float: left;
+    /* margin-top:15px; */
+    margin-left: 20px;
+    color: gray;
+}
+.order_box23{
+    height:20%;
+    width: 100%;
+    background-color: white;
+    border: 2px solid lightgray;
+}
+.order_box23 button{
+    height: 55px;
+    width: 130px;
+    font-size: 20px;
+    margin-top: 20px;
+    border: 2px solid orange;
+    background-color: black;
+    color: white;
+}
+.order_box23 button:hover{
+    background-color: orange;
+}
+.order_box31{
+    height:30%;
+    width: 100%;
+    background-color:black;
+}
+.order_box31 h1{
+    text-align: center;
+    font-size: 40PX;
+    color: white;
+}
+.order_box31 h3{
+    text-align: center;
+    color: white;
+    font-size:20px;
+    margin-top: 10px;
+}
+.order_box31:hover{
+    background-color: orange;
+}
+.order_box32{
+    height:50%;
+    width: 100%;
+    margin-top: -20px;
+}
+.order_box32 i{
+    font-size:30px;
+    float: left;
+    margin-left: 20px;
+    color: gray;
+}
+.order_box33{
+    height:20%;
+    width: 100%;
+    background-color: white;
+    border: 2px solid lightgray;
+}
+.order_box33 button{
+    height: 55px;
+    width: 130px;
+    font-size: 20px;
+    margin-top: 20px;
+    border: 2px solid orange;
+    background-color: black;
+    color: white;
+}
+.order_box33 button:hover{
+    background-color: orange;
+}
+.testimonials{
+    height: 560px;
+    width: 100%;
+    float: left;
+    background-image: url(https://www.ccl.org/wp-content/uploads/2020/04/employee-engagement-and-motivation-center-for-creative-leadership.jpg);
+    background-size: cover;
+
+}
+.testimonials h1{
+    text-align: center;
+    font-size:50px;
+    color: white;
+    margin-top: 40px;
+}
+.testimonials p{
+    color:gray;
+    margin-left: 100px;
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.testimonials_sub_box{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.8);
+}
+.testimonials_sub_box img{
+    height:70px;
+    width: 70px;
+    float: left;
+    border-radius: 50%;
+    margin-top: 50px;
+    margin-left: 570px;
+    border: 1px solid gray;
+}
+.testimonials_sub_box  h3{
+    color: white;
+    margin-top: 140px;
+    margin-left: 540px;
+}
+.testimonials_box1{
+    height: 180px;
+    width: 550px;
+    float: left;
+    background-color: black;
+    margin-left:350px;
+    margin-top: 50px;
+}
+.testimonials_box1 h2{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 40px;
+}
+.testimonials_box1 p{
+    color: gray;
+
+}
+.clients{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color: #EEA412;
+}
+.clients img{
+    margin-left: 20px;
+    margin-top: 80px;
+    color: orange;
+}
+.clients img:hover{
+    background-color: orange;
+    color:white;
+}
+.footer_mainbox{
+    height: 400px;
+    width: 100%;
+    float: left;
+    background-image: url(https://img.freepik.com/free-vector/abstract-blue-color-geometric-polygon-design-background_1055-23569.jpg?semt=ais_hybrid&w=740);
+    background-size: cover;
+}
+.footer_subbox{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.footer_box1{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box2{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box3{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box1 h2{
+    /* text-align: center; */
+    font-size: 35px;
+    margin-top: 100px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box1 p{
+    font-size:15px;
+    margin-top: 15px;
+    margin-left: 20px;
+    color:whitesmoke;
+}
+.footer_box1 i{
+    font-size: 30px;
+   margin-top:35px;
+   margin-left: 20px;
+}
+.footer_box2 h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 65px;
+    margin-left: 35px;
+}
+.footer_box2 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box3 h1{
+    font-size: 35px;
+    margin-top: 55px;
+    margin-left: 45px;
+    color: white;
+}
+.footer_box3 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 45px;
+    color: white;
+}
+
+
+

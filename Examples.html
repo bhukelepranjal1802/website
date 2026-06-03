@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<body>
+  <h1 id="title">Hello</h1>
+  <p class="item">Paragraph</p>
+  <input type="text" name="username">
+  <button id="btn">Click Me</button>
+
+  <script>
+    // 1. Output Possibility
+    document.write("Hello, World!<br>");      
+    alert("Welcome User");                     
+    console.log("Debug Info");                
+
+    // 2. Variables
+    let userName = "Amit";                   
+    const pi = 3.14;
+    var age = 21;                             
+    console.log(userName);                     
+
+    // 3. Variable Keywords
+    var color = "red";                         
+    function test() {
+      var color = "blue";                     
+      console.log("Inside:", color);
+    }
+    test();
+    console.log("Outside:", color);
+
+    function block() {
+      let count = 10;
+      console.log("Inside Block:", count);    
+    }
+    block();
+    // console.log(count); 
+
+    const price = 100;
+    // price = 120; 
+
+    // 4. Data Types
+    let name = 123;                            
+    let message = "Hi there";                 
+    let isActive = true;                       
+    let data = null;                           
+    let info;                                  
+
+    // 5. Operators
+    let x = 10;
+    let y = 5;
+    let total = x + y;                         
+
+    x += 2;                                   
+    y *= 2;                                  
+
+    let z = 7;
+    x++; ++y; --z;                            
+
+    if(x == y) {                             
+      console.log("Equal");
+    }
+
+    if((x > 5 && y < 3) || false) {           
+      alert("Check");
+    }
+
+    // 6. Control Statements
+    let marks = 75;
+    if (marks > 40) {                          
+      console.log("Pass");
+    } else {
+      console.log("Fail");
+    }
+
+    if(marks > 90) {
+      alert("Excellent");
+    } else if(marks > 75) {                    
+      alert("Good");
+    } else {
+      alert("Try again");
+    }
+
+    let grade = 'B';
+    switch(grade) {
+      case 'A':
+        console.log("Excellent");
+        break;
+      case 'B':
+        console.log("Good");
+        break;
+      default:
+        console.log("Unknown");
+    }
+
+    // 7. Loops
+    let i = 0;
+    while(i < 5) {                            
+      console.log("While:", i);
+      i++;
+    }
+
+    do {
+      console.log("DoWhile:", i);
+      i--;
+    } while (i > 0);
+
+    for(let j = 0; j < 10; j++) {
+      console.log("For:", j);
+    }
+
+    let student = {name: "Anil", age: 20};
+    for(let key in student) {
+      console.log(key + ": " + student[key]); 
+    }
+
+    // 8. Functions
+    function greet() {                        
+      alert("Hello!");
+    }
+    greet();
+
+    function add(a, b) {                      
+      return a + b;
+    }
+    console.log("Add:", add(5, 3));
+
+    function square(n) {
+      return n * n;
+    }
+    console.log("Square:", square(4));
+
+    const multi = function(a, b) {            
+      return a * b;
+    }
+    console.log("Multiply:", multi(2, 3));
+
+    const divide = (a, b) => {                
+      return a / b;
+    }
+    console.log("Divide:", divide(10, 2));
+
+    // 9. Objects
+    let person = {
+      name: "Ravi",
+      age: 25,
+      greet: function() {
+        alert("Hi " + this.name);
+      }
+    };
+    console.log(person["name"]);              
+    // person.greet();
+
+    // 10. Arrays
+    let fruits = ["apple", "banana", "mango"]; 
+    console.log(fruits[1]);                   
+    fruits.push("orange");
+    fruits.pop();
+
+    // 11. DOM Access
+    document.getElementById("title").innerText = "Welcome";  
+    document.getElementsByName("username")[0].value = "Amit";  
+    document.getElementsByClassName("item")[0].style.color = "red";  
+    document.getElementsByTagName("p")[0].style.fontSize = "20px";   
+    let btn = document.querySelector("#btn");
+    btn.onclick = function() {
+      alert("Button Clicked!");
+    }
+  </script>
+</body>
+</html>

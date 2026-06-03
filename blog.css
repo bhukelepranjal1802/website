@@ -1,0 +1,536 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+.main_menu{
+    height: 80px;
+    width: 100%;
+    float: left;
+    background-color: #4C5A7D;
+}
+.menu_logo{
+    height: 100%;
+    width: 30%;
+    float: left;
+}
+.menu_logo img{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.menu_option{
+    height: 100%;
+    width: 50%;
+    float: left;
+}
+
+.menu_option ul li {
+    display: inline-block;
+    margin-top:20px;
+    margin-left:20px;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.menu_option ul li a:hover{
+    color: orange;
+}
+.menu_option a{
+    display: inline-block; 
+    color: white;
+    text-decoration: none;
+}
+.menu_btn{
+    height: 100%;
+    width: 20%;
+    float: left;
+}
+.menu_btn .btn1 {
+    height: 50px;
+    width: 120px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 30px;
+    border: 2px solid orange;
+}
+.menu_btn .btn2 {
+    height: 40px;
+    width: 50px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 50px;
+    border: 2px solid orange;
+    display: none;
+
+}
+.menu_btn .btn1:hover{
+    background-color: orange;
+    color: white;
+}
+.blog_banner{
+    height: 350px;
+    width: 100%;
+    float: left;
+    background-image: url(about_banner\ img.webp);
+    background-size: cover;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.blog_banner_blur{
+    height: 94%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.blog_banner_blur h1{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 100px;
+    color: white;
+}
+.blog_banner_blur p{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+    color: white;
+}
+.blog_lorem{
+    height: 180px;
+    width: 100%;
+    float: left;
+}
+.blog_lorem p{
+    font-size: 25px;
+    text-align: center;
+    color: gray;
+}
+.bloger_box{
+    height: 1400px;
+    width: 100%;
+    float: left;
+}
+.bloger_box1{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box11{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPfnOkmi1qdzxRfjTIQvXglwSgBNCK_WKzVQ&s);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box12{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box12 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box12 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box13 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box13 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box13 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box13 button:hover{
+    background-color: orange;
+}
+.bloger_box2{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box21{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://media.gettyimages.com/id/1724550334/photo/mid-adult-woman-along-with-her-coworkers-working-on-a-laptop-in-an-office-cubicle.jpg?s=612x612&w=gi&k=20&c=GRnGGmCMkFLqqsF54vhcsuS_l7CpjNboPIarMWTFE6Q=);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box22{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box22 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box22 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box23 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box23 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box23 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box23 button:hover{
+    background-color: orange;
+}
+.bloger_box3{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box31{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://www.ziprecruiter.com/svc/fotomat/public-ziprecruiter/cms/968289548ChiefEngineer.jpg=ws1280x960);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box32{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box32 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box32 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box33 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box33 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box33 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box13 button:hover{
+    background-color: orange;
+}
+.bloger_box4{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box41{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8jhdb0zZQVQeOY3HWahO9yTIwWeuXBKPA7g&s);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box42{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box42 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box42 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box43 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box43 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box43 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box43 button:hover{
+    background-color: orange;
+}
+.bloger_box5{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box51{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://thumbs.dreamstime.com/b/developing-programming-coding-technologies-working-software-engineers-developing-applications-together-office-183234607.jpg);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box52{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box52 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box52 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box53 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box53 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box53 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box53 button:hover{
+    background-color: orange;
+}
+.bloger_box6{
+    height: 40%;
+    width: 30%;
+    float: left;
+    background-color: #F1F1F1;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.bloger_box61{
+    height: 40%;
+    width: 90%;
+    float: left;
+    background-image: url(https://thumbs.dreamstime.com/b/business-people-working-office-having-coffee-break-african-men-holding-document-using-laptop-98357973.jpg);
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    margin-left: 35px;
+}
+.bloger_box62{
+    height: 10%;
+    width: 100%;
+    float: left;
+}
+.bloger_box62 i{
+    font-size: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bloger_box62 p{
+font-size: 15px;
+float: left;
+margin-left: 10px;
+margin-top: 20px;
+color: orange;
+}
+.bloger_box63 h1{
+    font-size: 25px;
+    margin-top: 15px;
+}
+.bloger_box63 p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.bloger_box63 button{
+    height: 50px;
+    width: 100px;
+    border: 2px solid orange;
+    color: white;
+    background-color: black;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.bloger_box63 button:hover{
+    background-color: orange;
+}
+.clients{
+    height: 250px;
+    width: 100%;
+    float: left;
+    background-color: #EEA412;
+}
+.clients img{
+    margin-left: 20px;
+    margin-top: 80px;
+    color: orange;
+}
+.clients img:hover{
+    background-color: orange;
+    color:white;
+}
+.footer_mainbox{
+    height: 400px;
+    width: 100%;
+    float: left;
+    background-image: url(https://img.freepik.com/free-vector/abstract-blue-color-geometric-polygon-design-background_1055-23569.jpg?semt=ais_hybrid&w=740);
+    background-size: cover;
+}
+.footer_subbox{
+    height: 100%;
+    width: 100%;
+    float: left;
+    background-color: hsla(240,50%,10%,0.5);
+}
+.footer_box1{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box2{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box3{
+    height: 100%;
+    width: 33.33%;
+    float: left;
+}
+.footer_box1 h2{
+    /* text-align: center; */
+    font-size: 35px;
+    margin-top: 100px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box1 p{
+    font-size:15px;
+    margin-top: 15px;
+    margin-left: 20px;
+    color:whitesmoke;
+}
+.footer_box1 i{
+    font-size: 30px;
+   margin-top:35px;
+   margin-left: 20px;
+}
+.footer_box2 h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 65px;
+    margin-left: 35px;
+}
+.footer_box2 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 40px;
+    color: white;
+}
+.footer_box3 h1{
+    font-size: 35px;
+    margin-top: 55px;
+    margin-left: 45px;
+    color: white;
+}
+.footer_box3 ul li{
+    display: block;
+    margin-top: 25px;
+    margin-left: 45px;
+    color: white;
+}
